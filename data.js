@@ -1,7 +1,7 @@
 window.VIEWER_DEMO_DATA = {
   "schemaVersion": 2,
   "privacyMode": "aggregated",
-  "generatedAt": "2026-11-28T03:06:28.644Z",
+  "generatedAt": "2026-11-29T03:06:28.755Z",
   "technicians": [
     {
       "id": "T01",
@@ -182,7 +182,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-28",
+        "referenceDate": "2026-11-29",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -1602,7 +1602,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-28",
+        "referenceDate": "2026-11-29",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": false,
@@ -2539,7 +2539,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-28",
+        "referenceDate": "2026-11-29",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -3280,7 +3280,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-28",
+        "referenceDate": "2026-11-29",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -5513,7 +5513,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-28",
+        "referenceDate": "2026-11-29",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -6385,7 +6385,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-28",
+        "referenceDate": "2026-11-29",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -7106,7 +7106,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-28",
+        "referenceDate": "2026-11-29",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -8277,7 +8277,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-28",
+        "referenceDate": "2026-11-29",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -9098,7 +9098,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-28",
+        "referenceDate": "2026-11-29",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -9107,9 +9107,9 @@ window.VIEWER_DEMO_DATA = {
             {
               "id": "today",
               "label": "Hoje",
-              "caption": "28/11 · parcial",
+              "caption": "29/11 · parcial",
               "executedHours": 0,
-              "expectedHours": 19,
+              "expectedHours": 24,
               "adherence": 0,
               "status": "Em andamento",
               "tone": "neutral"
@@ -9117,20 +9117,20 @@ window.VIEWER_DEMO_DATA = {
             {
               "id": "week",
               "label": "Semana",
-              "caption": "22/11 a 28/11 · semana em andamento",
-              "executedHours": 18.416666666,
-              "expectedHours": 106,
-              "adherence": 17.37421383584906,
+              "caption": "29/11 a 29/11 · semana em andamento",
+              "executedHours": 0,
+              "expectedHours": 24,
+              "adherence": 0,
               "status": "Em andamento",
               "tone": "neutral"
             },
             {
               "id": "month",
               "label": "Mês até ontem",
-              "caption": "01/11 a 27/11",
+              "caption": "01/11 a 28/11",
               "executedHours": 199.83333333000002,
-              "expectedHours": 352,
-              "adherence": 56.770833332386374,
+              "expectedHours": 371,
+              "adherence": 53.86343216442049,
               "status": "Em evolução",
               "tone": "progress"
             }
@@ -9145,7 +9145,7 @@ window.VIEWER_DEMO_DATA = {
               {
                 "id": "today",
                 "label": "Hoje",
-                "caption": "28/11 · parcial",
+                "caption": "29/11 · parcial",
                 "executedHours": 0,
                 "expectedHours": 9.5,
                 "adherence": 0,
@@ -9155,20 +9155,20 @@ window.VIEWER_DEMO_DATA = {
               {
                 "id": "week",
                 "label": "Semana",
-                "caption": "22/11 a 28/11 · semana em andamento",
-                "executedHours": 18.416666666,
-                "expectedHours": 38,
-                "adherence": 48.46491227894737,
+                "caption": "29/11 a 29/11 · semana em andamento",
+                "executedHours": 0,
+                "expectedHours": 9.5,
+                "adherence": 0,
                 "status": "Em andamento",
                 "tone": "neutral"
               },
               {
                 "id": "month",
                 "label": "Mês até ontem",
-                "caption": "01/11 a 27/11",
+                "caption": "01/11 a 28/11",
                 "executedHours": 120.66666666399999,
-                "expectedHours": 123.5,
-                "adherence": 97.70580296680161,
+                "expectedHours": 133,
+                "adherence": 90.72681704060149,
                 "status": "Meta atingida",
                 "tone": "good"
               }
@@ -9182,7 +9182,7 @@ window.VIEWER_DEMO_DATA = {
               {
                 "id": "today",
                 "label": "Hoje",
-                "caption": "28/11 · parcial",
+                "caption": "29/11 · parcial",
                 "executedHours": 0,
                 "expectedHours": 9.5,
                 "adherence": 0,
@@ -9192,9 +9192,9 @@ window.VIEWER_DEMO_DATA = {
               {
                 "id": "week",
                 "label": "Semana",
-                "caption": "22/11 a 28/11 · semana em andamento",
+                "caption": "29/11 a 29/11 · semana em andamento",
                 "executedHours": 0,
-                "expectedHours": 38,
+                "expectedHours": 9.5,
                 "adherence": 0,
                 "status": "Em andamento",
                 "tone": "neutral"
@@ -9202,10 +9202,10 @@ window.VIEWER_DEMO_DATA = {
               {
                 "id": "month",
                 "label": "Mês até ontem",
-                "caption": "01/11 a 27/11",
+                "caption": "01/11 a 28/11",
                 "executedHours": 79.16666666599995,
-                "expectedHours": 123.5,
-                "adherence": 64.10256410202425,
+                "expectedHours": 133,
+                "adherence": 59.52380952330824,
                 "status": "Em evolução",
                 "tone": "progress"
               }
@@ -9219,9 +9219,9 @@ window.VIEWER_DEMO_DATA = {
               {
                 "id": "today",
                 "label": "Hoje",
-                "caption": "28/11 · parcial",
+                "caption": "29/11 · parcial",
                 "executedHours": 0,
-                "expectedHours": 0,
+                "expectedHours": 5,
                 "adherence": 0,
                 "status": "Em andamento",
                 "tone": "neutral"
@@ -9229,9 +9229,9 @@ window.VIEWER_DEMO_DATA = {
               {
                 "id": "week",
                 "label": "Semana",
-                "caption": "22/11 a 28/11 · semana em andamento",
+                "caption": "29/11 a 29/11 · semana em andamento",
                 "executedHours": 0,
-                "expectedHours": 30,
+                "expectedHours": 5,
                 "adherence": 0,
                 "status": "Em andamento",
                 "tone": "neutral"
@@ -9239,7 +9239,7 @@ window.VIEWER_DEMO_DATA = {
               {
                 "id": "month",
                 "label": "Mês até ontem",
-                "caption": "01/11 a 27/11",
+                "caption": "01/11 a 28/11",
                 "executedHours": 0,
                 "expectedHours": 105,
                 "adherence": 0,
