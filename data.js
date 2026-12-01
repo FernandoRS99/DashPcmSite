@@ -1,7 +1,7 @@
 window.VIEWER_DEMO_DATA = {
   "schemaVersion": 2,
   "privacyMode": "aggregated",
-  "generatedAt": "2026-11-30T03:06:28.796Z",
+  "generatedAt": "2026-12-01T03:06:28.848Z",
   "technicians": [
     {
       "id": "T01",
@@ -182,7 +182,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-30",
+        "referenceDate": "2026-12-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -1602,7 +1602,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-30",
+        "referenceDate": "2026-12-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": false,
@@ -2539,7 +2539,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-30",
+        "referenceDate": "2026-12-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -3280,7 +3280,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-30",
+        "referenceDate": "2026-12-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -5513,7 +5513,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-30",
+        "referenceDate": "2026-12-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -6385,7 +6385,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-30",
+        "referenceDate": "2026-12-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -7106,7 +7106,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-30",
+        "referenceDate": "2026-12-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -8277,7 +8277,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-30",
+        "referenceDate": "2026-12-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -9098,7 +9098,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-11-30",
+        "referenceDate": "2026-12-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -9106,31 +9106,31 @@ window.VIEWER_DEMO_DATA = {
           "periods": [
             {
               "id": "today",
-              "label": "Hoje",
-              "caption": "30/11 · parcial",
+              "label": "Último dia",
+              "caption": "30/11",
               "executedHours": 0,
               "expectedHours": 5,
               "adherence": 0,
-              "status": "Em andamento",
-              "tone": "neutral"
+              "status": "Crítico",
+              "tone": "critical"
             },
             {
               "id": "week",
               "label": "Semana",
-              "caption": "29/11 a 30/11 · semana em andamento",
+              "caption": "29/11 a 30/11 · período encerrado",
               "executedHours": 0,
               "expectedHours": 29,
               "adherence": 0,
-              "status": "Em andamento",
-              "tone": "neutral"
+              "status": "Crítico",
+              "tone": "critical"
             },
             {
               "id": "month",
-              "label": "Mês até ontem",
-              "caption": "01/11 a 29/11",
+              "label": "Mês fechado",
+              "caption": "01/11 a 30/11",
               "executedHours": 199.83333333000002,
-              "expectedHours": 395,
-              "adherence": 50.59071729873418,
+              "expectedHours": 400,
+              "adherence": 49.958333332500004,
               "status": "Em evolução",
               "tone": "progress"
             }
@@ -9144,28 +9144,28 @@ window.VIEWER_DEMO_DATA = {
             "periods": [
               {
                 "id": "today",
-                "label": "Hoje",
-                "caption": "30/11 · parcial",
+                "label": "Último dia",
+                "caption": "30/11",
                 "executedHours": 0,
                 "expectedHours": 0,
                 "adherence": 0,
-                "status": "Em andamento",
+                "status": "Sem carga prevista",
                 "tone": "neutral"
               },
               {
                 "id": "week",
                 "label": "Semana",
-                "caption": "29/11 a 30/11 · semana em andamento",
+                "caption": "29/11 a 30/11 · período encerrado",
                 "executedHours": 0,
                 "expectedHours": 9.5,
                 "adherence": 0,
-                "status": "Em andamento",
-                "tone": "neutral"
+                "status": "Crítico",
+                "tone": "critical"
               },
               {
                 "id": "month",
-                "label": "Mês até ontem",
-                "caption": "01/11 a 29/11",
+                "label": "Mês fechado",
+                "caption": "01/11 a 30/11",
                 "executedHours": 120.66666666399999,
                 "expectedHours": 142.5,
                 "adherence": 84.67836257122806,
@@ -9181,28 +9181,28 @@ window.VIEWER_DEMO_DATA = {
             "periods": [
               {
                 "id": "today",
-                "label": "Hoje",
-                "caption": "30/11 · parcial",
+                "label": "Último dia",
+                "caption": "30/11",
                 "executedHours": 0,
                 "expectedHours": 0,
                 "adherence": 0,
-                "status": "Em andamento",
+                "status": "Sem carga prevista",
                 "tone": "neutral"
               },
               {
                 "id": "week",
                 "label": "Semana",
-                "caption": "29/11 a 30/11 · semana em andamento",
+                "caption": "29/11 a 30/11 · período encerrado",
                 "executedHours": 0,
                 "expectedHours": 9.5,
                 "adherence": 0,
-                "status": "Em andamento",
-                "tone": "neutral"
+                "status": "Crítico",
+                "tone": "critical"
               },
               {
                 "id": "month",
-                "label": "Mês até ontem",
-                "caption": "01/11 a 29/11",
+                "label": "Mês fechado",
+                "caption": "01/11 a 30/11",
                 "executedHours": 79.16666666599995,
                 "expectedHours": 142.5,
                 "adherence": 55.555555555087686,
@@ -9218,30 +9218,30 @@ window.VIEWER_DEMO_DATA = {
             "periods": [
               {
                 "id": "today",
-                "label": "Hoje",
-                "caption": "30/11 · parcial",
+                "label": "Último dia",
+                "caption": "30/11",
                 "executedHours": 0,
                 "expectedHours": 5,
                 "adherence": 0,
-                "status": "Em andamento",
-                "tone": "neutral"
+                "status": "Crítico",
+                "tone": "critical"
               },
               {
                 "id": "week",
                 "label": "Semana",
-                "caption": "29/11 a 30/11 · semana em andamento",
+                "caption": "29/11 a 30/11 · período encerrado",
                 "executedHours": 0,
                 "expectedHours": 10,
                 "adherence": 0,
-                "status": "Em andamento",
-                "tone": "neutral"
+                "status": "Crítico",
+                "tone": "critical"
               },
               {
                 "id": "month",
-                "label": "Mês até ontem",
-                "caption": "01/11 a 29/11",
+                "label": "Mês fechado",
+                "caption": "01/11 a 30/11",
                 "executedHours": 0,
-                "expectedHours": 110,
+                "expectedHours": 115,
                 "adherence": 0,
                 "status": "Crítico",
                 "tone": "critical"
