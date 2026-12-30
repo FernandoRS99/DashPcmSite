@@ -1,7 +1,7 @@
 window.VIEWER_DEMO_DATA = {
   "schemaVersion": 2,
   "privacyMode": "aggregated",
-  "generatedAt": "2026-12-30T03:06:28.884Z",
+  "generatedAt": "2026-12-30T08:06:29.115Z",
   "technicians": [
     {
       "id": "T01",
@@ -9242,6 +9242,293 @@ window.VIEWER_DEMO_DATA = {
                 "caption": "01/11 a 30/11",
                 "executedHours": 0,
                 "expectedHours": 115,
+                "adherence": 0,
+                "status": "Crítico",
+                "tone": "critical"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "2026-12": {
+      "privacyMode": "aggregated",
+      "monthlyTarget": 285,
+      "monthlyTargets": [
+        {
+          "technicianId": "T05",
+          "scaleType": "3x3",
+          "targetHours": 0,
+          "isActive": 0
+        },
+        {
+          "technicianId": "T03",
+          "scaleType": "3x3",
+          "targetHours": 142.5,
+          "isActive": 1
+        },
+        {
+          "technicianId": "T02",
+          "scaleType": "3x3",
+          "targetHours": 142.5,
+          "isActive": 1
+        },
+        {
+          "technicianId": "T01",
+          "scaleType": "manual",
+          "targetHours": 0,
+          "isActive": 0
+        },
+        {
+          "technicianId": "T04",
+          "scaleType": "manual",
+          "targetHours": 0,
+          "isActive": 0
+        }
+      ],
+      "orders": [
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-03",
+          "orderType": "Preventiva",
+          "executedHours": 0.9
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-03",
+          "orderType": "Preventiva",
+          "executedHours": 0.9
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-03",
+          "orderType": "Preventiva",
+          "executedHours": 0.9
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-05",
+          "orderType": "Preventiva",
+          "executedHours": 0.902777778
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-05",
+          "orderType": "Preventiva",
+          "executedHours": 0.902777778
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-05",
+          "orderType": "Preventiva",
+          "executedHours": 0.902777778
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-05",
+          "orderType": "Preventiva",
+          "executedHours": 0.902777778
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-05",
+          "orderType": "Preventiva",
+          "executedHours": 0.902777778
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-05",
+          "orderType": "Preventiva",
+          "executedHours": 0.902777777
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-06",
+          "orderType": "Corretiva",
+          "executedHours": 5
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-10",
+          "orderType": "Corretiva",
+          "executedHours": 11
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-11",
+          "orderType": "Corretiva",
+          "executedHours": 10.5
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-15",
+          "orderType": "Corretiva",
+          "executedHours": 5
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-16",
+          "orderType": "Corretiva",
+          "executedHours": 2
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-23",
+          "orderType": "Corretiva",
+          "executedHours": 6
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-24",
+          "orderType": "Corretiva",
+          "executedHours": 3.466666667
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-27",
+          "orderType": "Corretiva",
+          "executedHours": 10
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-28",
+          "orderType": "Corretiva",
+          "executedHours": 10
+        },
+        {
+          "aggregate": true,
+          "technicianId": "T02",
+          "date": "2026-12-29",
+          "orderType": "Corretiva",
+          "executedHours": 10
+        }
+      ],
+      "workRhythm": {
+        "referenceDate": "2026-12-30",
+        "general": {
+          "scopeLabel": "Meta diária da equipe",
+          "available": true,
+          "formalDailyHours": 19,
+          "periods": [
+            {
+              "id": "today",
+              "label": "Hoje",
+              "caption": "30/12 · parcial",
+              "executedHours": 0,
+              "expectedHours": 0,
+              "adherence": 0,
+              "status": "Em andamento",
+              "tone": "neutral"
+            },
+            {
+              "id": "week",
+              "label": "Semana",
+              "caption": "27/12 a 30/12 · semana em andamento",
+              "executedHours": 30,
+              "expectedHours": 57,
+              "adherence": 52.63157894736842,
+              "status": "Em andamento",
+              "tone": "neutral"
+            },
+            {
+              "id": "month",
+              "label": "Mês até ontem",
+              "caption": "01/12 a 29/12",
+              "executedHours": 81.083333334,
+              "expectedHours": 285,
+              "adherence": 28.45029239789474,
+              "status": "Crítico",
+              "tone": "critical"
+            }
+          ]
+        },
+        "technicians": {
+          "T02": {
+            "scopeLabel": "Fernando R.",
+            "available": true,
+            "formalDailyHours": 9.5,
+            "periods": [
+              {
+                "id": "today",
+                "label": "Hoje",
+                "caption": "30/12 · parcial",
+                "executedHours": 0,
+                "expectedHours": 0,
+                "adherence": 0,
+                "status": "Em andamento",
+                "tone": "neutral"
+              },
+              {
+                "id": "week",
+                "label": "Semana",
+                "caption": "27/12 a 30/12 · semana em andamento",
+                "executedHours": 30,
+                "expectedHours": 28.5,
+                "adherence": 105.26315789473684,
+                "status": "Em andamento",
+                "tone": "neutral"
+              },
+              {
+                "id": "month",
+                "label": "Mês até ontem",
+                "caption": "01/12 a 29/12",
+                "executedHours": 81.083333334,
+                "expectedHours": 142.5,
+                "adherence": 56.90058479578948,
+                "status": "Em evolução",
+                "tone": "progress"
+              }
+            ]
+          },
+          "T03": {
+            "scopeLabel": "Irving G.",
+            "available": true,
+            "formalDailyHours": 9.5,
+            "periods": [
+              {
+                "id": "today",
+                "label": "Hoje",
+                "caption": "30/12 · parcial",
+                "executedHours": 0,
+                "expectedHours": 0,
+                "adherence": 0,
+                "status": "Em andamento",
+                "tone": "neutral"
+              },
+              {
+                "id": "week",
+                "label": "Semana",
+                "caption": "27/12 a 30/12 · semana em andamento",
+                "executedHours": 0,
+                "expectedHours": 28.5,
+                "adherence": 0,
+                "status": "Em andamento",
+                "tone": "neutral"
+              },
+              {
+                "id": "month",
+                "label": "Mês até ontem",
+                "caption": "01/12 a 29/12",
+                "executedHours": 0,
+                "expectedHours": 142.5,
                 "adherence": 0,
                 "status": "Crítico",
                 "tone": "critical"
