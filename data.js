@@ -1,7 +1,7 @@
 window.VIEWER_DEMO_DATA = {
   "schemaVersion": 2,
   "privacyMode": "aggregated",
-  "generatedAt": "2026-12-31T03:06:28.825Z",
+  "generatedAt": "2027-01-01T03:04:33.356Z",
   "technicians": [
     {
       "id": "T01",
@@ -182,7 +182,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-12-31",
+        "referenceDate": "2027-01-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -1602,7 +1602,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-12-31",
+        "referenceDate": "2027-01-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": false,
@@ -2539,7 +2539,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-12-31",
+        "referenceDate": "2027-01-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -3280,7 +3280,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-12-31",
+        "referenceDate": "2027-01-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -5513,7 +5513,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-12-31",
+        "referenceDate": "2027-01-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -6385,7 +6385,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-12-31",
+        "referenceDate": "2027-01-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -7106,7 +7106,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-12-31",
+        "referenceDate": "2027-01-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -8277,7 +8277,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-12-31",
+        "referenceDate": "2027-01-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -9098,7 +9098,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-12-31",
+        "referenceDate": "2027-01-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -9422,7 +9422,7 @@ window.VIEWER_DEMO_DATA = {
         }
       ],
       "workRhythm": {
-        "referenceDate": "2026-12-31",
+        "referenceDate": "2027-01-01",
         "general": {
           "scopeLabel": "Meta diária da equipe",
           "available": true,
@@ -9430,28 +9430,28 @@ window.VIEWER_DEMO_DATA = {
           "periods": [
             {
               "id": "today",
-              "label": "Hoje",
-              "caption": "31/12 · parcial",
+              "label": "Último dia",
+              "caption": "31/12",
               "executedHours": 0,
               "expectedHours": 0,
               "adherence": 0,
-              "status": "Em andamento",
+              "status": "Sem carga prevista",
               "tone": "neutral"
             },
             {
               "id": "week",
               "label": "Semana",
-              "caption": "27/12 a 31/12 · semana em andamento",
+              "caption": "27/12 a 31/12 · período encerrado",
               "executedHours": 30,
               "expectedHours": 57,
               "adherence": 52.63157894736842,
-              "status": "Em andamento",
-              "tone": "neutral"
+              "status": "Em evolução",
+              "tone": "progress"
             },
             {
               "id": "month",
-              "label": "Mês até ontem",
-              "caption": "01/12 a 30/12",
+              "label": "Mês fechado",
+              "caption": "01/12 a 31/12",
               "executedHours": 81.083333334,
               "expectedHours": 285,
               "adherence": 28.45029239789474,
@@ -9468,28 +9468,28 @@ window.VIEWER_DEMO_DATA = {
             "periods": [
               {
                 "id": "today",
-                "label": "Hoje",
-                "caption": "31/12 · parcial",
+                "label": "Último dia",
+                "caption": "31/12",
                 "executedHours": 0,
                 "expectedHours": 0,
                 "adherence": 0,
-                "status": "Em andamento",
+                "status": "Sem carga prevista",
                 "tone": "neutral"
               },
               {
                 "id": "week",
                 "label": "Semana",
-                "caption": "27/12 a 31/12 · semana em andamento",
+                "caption": "27/12 a 31/12 · período encerrado",
                 "executedHours": 30,
                 "expectedHours": 28.5,
                 "adherence": 105.26315789473684,
-                "status": "Em andamento",
-                "tone": "neutral"
+                "status": "Excelente",
+                "tone": "excellent"
               },
               {
                 "id": "month",
-                "label": "Mês até ontem",
-                "caption": "01/12 a 30/12",
+                "label": "Mês fechado",
+                "caption": "01/12 a 31/12",
                 "executedHours": 81.083333334,
                 "expectedHours": 142.5,
                 "adherence": 56.90058479578948,
@@ -9505,28 +9505,28 @@ window.VIEWER_DEMO_DATA = {
             "periods": [
               {
                 "id": "today",
-                "label": "Hoje",
-                "caption": "31/12 · parcial",
+                "label": "Último dia",
+                "caption": "31/12",
                 "executedHours": 0,
                 "expectedHours": 0,
                 "adherence": 0,
-                "status": "Em andamento",
+                "status": "Sem carga prevista",
                 "tone": "neutral"
               },
               {
                 "id": "week",
                 "label": "Semana",
-                "caption": "27/12 a 31/12 · semana em andamento",
+                "caption": "27/12 a 31/12 · período encerrado",
                 "executedHours": 0,
                 "expectedHours": 28.5,
                 "adherence": 0,
-                "status": "Em andamento",
-                "tone": "neutral"
+                "status": "Crítico",
+                "tone": "critical"
               },
               {
                 "id": "month",
-                "label": "Mês até ontem",
-                "caption": "01/12 a 30/12",
+                "label": "Mês fechado",
+                "caption": "01/12 a 31/12",
                 "executedHours": 0,
                 "expectedHours": 142.5,
                 "adherence": 0,
